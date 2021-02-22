@@ -12,7 +12,7 @@ Glissez y les fichiers suivant :
 Créez ensuite un dossier nommé *includes*.
 Déposez également les fichiers suivant :
 
-* blocks.php (Un fichier un peu spécial, consultez cette page pour plus d'information.)
+* blocks.php (Un fichier un peu spécial, consultez [cette page](https://github.com/ripley2459/atoum/wiki/Blocks.php) pour plus d'information.)
 * functions.php (Les fonctions appelées sur votre site.)
 * infos.txt (Les informations de votre thèmes, voir cette page pour plus d'informations.)
 * preview.png (Une image pour représenter votre thème.)
