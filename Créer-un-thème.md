@@ -14,7 +14,7 @@ Déposez également les fichiers suivant :
 
 * blocks.php (Un fichier un peu spécial, consultez [cette page](https://github.com/ripley2459/atoum/wiki/Blocks.php) pour plus d'information.)
 * functions.php (Les fonctions appelées sur votre site.)
-* infos.txt (Les informations de votre thèmes, voir cette page pour plus d'informations.)
+* infos.txt (Les informations de votre thèmes, voir [cette page](https://github.com/ripley2459/atoum/wiki/Infos.txt) pour plus d'informations.)
 * preview.png (Une image pour représenter votre thème.)
 * scripts.js (Les scripts qui seront appelés sur votre site.)
 * style.css (Le css de votre thème et appliqué sur votre site.)
