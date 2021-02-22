@@ -1,28 +1,20 @@
 # Comment créer un thème avec Atoum ?
 
 Créez un dossier **nommé sans espaces** sous le repertoire suivant : *root/content/themes/*
-
 Glissez y les fichiers suivant :
 
-* page.php
-* posts.php
-* single.php
-* header.php
-* footer.php
+* footer.php (Le pied de page de votre site.)
+* header.php (L'en-tête de votre site.)
+* page.php (Le template pour les pages statiques.)
+* posts.php (La page qui va lister les articles.)
+* single.php (La page qui affiche un seul article.)
 
-Ce sont les templates de pages qui seront utilisés dans le squelette du CMS.
-
+Créez ensuite un dossier nommé *includes*.
 Déposez également les fichiers suivant :
 
-* infos.txt
-* preview.png
-
-Ce sont respectivement un fichier contenant les informations de votre thème et une image représentative de celui-ci.
-
-Pour finir créez un dossier nommé *includes* dans lequel vous déposez :
-
-* style.css
-* functions.php
-* scripts.js
-
-Ces fichiers sont appelés sur toutes les pages de votre site et permettent de faire fonctionner votre thème.
+* blocks.php (Un fichier un peu spécial, consultez cette page pour plus d'information.)
+* functions.php (Les fonctions appelées sur votre site.)
+* infos.txt (Les informations de votre thèmes, voir cette page pour plus d'informations.)
+* preview.png (Une image pour représenter votre thème.)
+* scripts.js (Les scripts qui seront appelés sur votre site.)
+* style.css (Le css de votre thème et appliqué sur votre site.)
